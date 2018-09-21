@@ -7,6 +7,7 @@ Design a robotic sand art machine which is safe to use, user-friendly for any ag
 
 ## Task 2.3: Functional structure (Write detailed system subfunctions for each use case)
 
-Usecase 1 |Subfunctions list |   
-----------|------------------|
+Use case 1 |Subfunctions list |   
+-----------|------------------|
+Selecting the design|   |
 
