@@ -10,11 +10,11 @@ Design a robotic sand art machine which is safe to use, user-friendly for any ag
 
 ## Task 2.3: Functional structure (Write detailed system subfunctions for each use case)
 
-Use case 1 |Subfunctions list |   
+Use case  |Subfunctions list |   
 -----------|------------------|
-Selecting the design| subfunctions list |
-Processing the selected design|subfunctions list|
-The indication of completion |Subfunctions list|
+1.Selecting the design|  ![capture 3](https://user-images.githubusercontent.com/42449307/45911275-b2108400-be2e-11e8-9b09-b7dfcdf0fa75.PNG)|
+2.Processing the selected design|![capture 4](https://user-images.githubusercontent.com/42449307/45911343-92c62680-be2f-11e8-8137-6de12f20914d.PNG)|
+3.The indication of completion |![capture 5](https://user-images.githubusercontent.com/42449307/45911370-efc1dc80-be2f-11e8-8116-1366afadb62e.PNG)|
 
 ##Task 2.4: List the inputs, outputs of the system and represent black box model
 Inputs|outputs|
@@ -29,6 +29,7 @@ Inputs|outputs|
 
 ![capture1](https://user-images.githubusercontent.com/42449307/45911088-9c9a5a80-be2c-11e8-8dac-e770bd6eac11.PNG)
 ##Task 2.6: complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (you are allowed to use the internet to explore means)
+
 Function|mean1|mean2|mean3|mean4|
 --------|-----|-----|-----|-----|
 1.Movement of the brush|Rack's|wheels|Belt driven|Magnet|
