@@ -39,6 +39,7 @@ Function|mean1|mean2|mean3|mean4|
 
 ## Task2.7: In the above table draw the selection path of the concepts. Draw the four conceptual models below.
 
+
 ### Concept 1:![dc77eda6-af27-4906-abd3-1979beb8ded6](https://user-images.githubusercontent.com/42449307/45911490-ad999a80-be31-11e8-9076-a3c0974d813e.jpg)
 -It is based on the concept of writing robot, which can be converted into sand art machine with minor tweaks,
 -Quality of sand: 2kg
@@ -52,9 +53,10 @@ Function|mean1|mean2|mean3|mean4|
 
 
 ### concept 3:![5b50b8d2-2f7b-4312-a8ba-04ca7dfcaabd 2](https://user-images.githubusercontent.com/42449307/45911515-fcdfcb00-be31-11e8-9146-404937bcb619.jpg)
--Quantity of sand;0.6 kg
+-The quantity of sand;0.6 kg
 -Quality of sand: fine without pebbles.
 -Motors being used to rotate the plates of design and sand is being filled in the funnel to drop the sand on the design plate to produce designs on the table.
+
 
 ### concept 4:![5b50b8d2-2f7b-4312-a8ba-04ca7dfcaabd 3](https://user-images.githubusercontent.com/42449307/45911520-1123c800-be32-11e8-8deb-96c7a5c39aae.jpg)
 -Designs are monitored through the laptop.
