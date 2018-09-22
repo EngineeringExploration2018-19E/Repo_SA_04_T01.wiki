@@ -23,7 +23,11 @@ Inputs|outputs|
 2.Data|2.Data|
 3.Material|3.Material|
 
+![capture](https://user-images.githubusercontent.com/42449307/45910929-fa2da780-be2a-11e8-8f88-aed0082258b6.PNG)
+
 ##Task 2.5: write the glass box representation of the above system 
+
+![capture1](https://user-images.githubusercontent.com/42449307/45911088-9c9a5a80-be2c-11e8-8dac-e770bd6eac11.PNG)
 ##Task 2.6: complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (you are allowed to use the internet to explore means)
 Function|mean1|mean2|mean3|mean4|
 --------|-----|-----|-----|-----|
