@@ -12,6 +12,31 @@ Design a robotic sand art machine which is safe to use, user-friendly for any ag
 
 Use case 1 |Subfunctions list |   
 -----------|------------------|
-Selecting the design| 1. 1.  |
+Selecting the design| subfunctions list |
+Processing the selected design|subfunctions list|
+The indication of completion |Subfunctions list|
+
+##Task 2.4: List the inputs, outputs of the system and represent black box model
+Inputs|outputs|
+------|-------|
+1.Energy|1.Energy|
+2.Data|2.Data|
+3.Material|3.Material|
+
+##Task 2.5: write the glass box representation of the above system 
+##Task 2.6: complete the morphological chart by exploring the other alternative means of achieving the subfunctions. (you are allowed to use the internet to explore means)
+Function|mean1|mean2|mean3|mean4|
+--------|-----|-----|-----|-----|
+1.Movement of the brush|Rack's|wheels|Belt driven|Magnet|
+2.Display|LCD|Monitor|Mobile|Hologramic display|
+3.Input|Button |laptop|Voice command|Attach input|
+4.Indication|LED bulb|Buzzer|Lcd|Voice message|
+
+##Task2.7: In the above table draw the selection path of the concepts. Draw the four conceptual models below.
+Concept 1:
+Concept 2:
+concept 3:
+concept 4:
+
 
 
