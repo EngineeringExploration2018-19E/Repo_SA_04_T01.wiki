@@ -31,6 +31,16 @@ Steps to be followed for creating Product Architecture
 
 ![capture21](https://user-images.githubusercontent.com/42449307/45912712-95327b80-be43-11e8-8284-484d8a053d49.PNG)
 
+Interaction  between subsystem 
+
+1.Material interaction: The branch and sand will be interacted to produce designs.
+
+2.Energy interaction: Energy is transmitted between the subsystems.
+
+3.Data interaction: The design selected by the user is being drawn on the sand by the brush.
+
+4.Spatial interaction: The geometrical dimension, degrees of freedom, tolerances, and constraints that must be maintained between the subsystems.
+
 
 
 
