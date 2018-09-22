@@ -27,7 +27,7 @@ Steps to be followed for creating Product Architecture
 
 ![capture 12](https://user-images.githubusercontent.com/42449307/45912742-e8a4c980-be43-11e8-9b8c-0e7f72651bdf.PNG)
 
-### Step 4. Identify interactions between subsystems
+### Step 5. Identify interactions between subsystems
 
 ![capture21](https://user-images.githubusercontent.com/42449307/45912712-95327b80-be43-11e8-8284-484d8a053d49.PNG)
 
