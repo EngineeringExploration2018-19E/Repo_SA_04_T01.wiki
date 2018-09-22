@@ -6,7 +6,7 @@ Design a robotic sand art machine which is safe to use, user-friendly for any ag
 ## Task 2.2: Write use case diagram to represent the above system.
 
 
-![1 2](https://user-images.githubusercontent.com/42449307/45887524-8d3df180-bdd9-11e8-8f60-93f1c1dd1afd.jpg)
+![capture 222](https://user-images.githubusercontent.com/42449307/45912837-a2506a00-be45-11e8-8677-06b7a274c529.PNG)
 
 ## Task 2.3: Functional structure (Write detailed system subfunctions for each use case)
 
