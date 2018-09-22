@@ -1,0 +1,38 @@
+# Product Architecture
+
+## Product Architecture
+The arrangement of functional elements into physical chunks which become the building blocks of the product.
+
+Steps to be followed for creating Product Architecture
+
+1. Create the functional structure
+2. Clustering the associated functions and sub-functions into Module chunks.
+3. Create a geometric layout.
+4. Identify the interactions between the subsystems.
+
+### Step 1. Creation of the functional structure
+
+![capture 6](https://user-images.githubusercontent.com/42449307/45911992-6fec4000-be38-11e8-9883-1226e5733c1a.PNG)
+
+### Step 2. Clustering of associated functions and sub-functions into module chunks
+![capture 7](https://user-images.githubusercontent.com/42449307/45912030-e426e380-be38-11e8-9bc2-775b2f3d1d78.PNG)
+
+![capture 8](https://user-images.githubusercontent.com/42449307/45912117-3b798380-be3a-11e8-9308-67b54a259d28.PNG)
+
+### Step 3. Component hierarchy
+
+![capture 22](https://user-images.githubusercontent.com/42449307/45912681-13425280-be43-11e8-978c-f42465264c1d.PNG)
+
+### Step 4.Geometric layout
+
+![capture 12](https://user-images.githubusercontent.com/42449307/45912742-e8a4c980-be43-11e8-9b8c-0e7f72651bdf.PNG)
+
+### Step 4. Identify interactions between subsystems
+
+![capture21](https://user-images.githubusercontent.com/42449307/45912712-95327b80-be43-11e8-8284-484d8a053d49.PNG)
+
+
+
+
+
+
