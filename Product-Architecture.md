@@ -21,7 +21,7 @@ Steps to be followed for creating Product Architecture
 
 ### Step 3. Component hierarchy
 
-![capture 22](https://user-images.githubusercontent.com/42449307/45912681-13425280-be43-11e8-978c-f42465264c1d.PNG)
+![capture121](https://user-images.githubusercontent.com/42449307/45935338-1adf3400-bfc8-11e8-95bd-e44dcd8cf4cd.PNG)
 
 ### Step 4.Geometric layout
 
