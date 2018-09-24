@@ -10,11 +10,18 @@ Steps to be followed for creating Product Architecture
 3. Create a geometric layout.
 4. Identify the interactions between the subsystems.
 
+## Pub chart
+
+![00](https://user-images.githubusercontent.com/42449307/45939237-a5d32500-bfee-11e8-84d4-c7ded07b63e8.PNG)
+
+![000](https://user-images.githubusercontent.com/42449307/45939283-fcd8fa00-bfee-11e8-91c5-c430b97504f6.PNG)
+
 ### Step 1. Creation of the functional structure
 
-![capture 6](https://user-images.githubusercontent.com/42449307/45911992-6fec4000-be38-11e8-9883-1226e5733c1a.PNG)
+![99](https://user-images.githubusercontent.com/42449307/45939168-27768300-bfee-11e8-9831-0b5acc086d6b.PNG)
 
 ### Step 2. Clustering of associated functions and sub-functions into module chunks
+
 ![capture 7](https://user-images.githubusercontent.com/42449307/45912030-e426e380-be38-11e8-9bc2-775b2f3d1d78.PNG)
 
 ![capture 8](https://user-images.githubusercontent.com/42449307/45912117-3b798380-be3a-11e8-9308-67b54a259d28.PNG)
