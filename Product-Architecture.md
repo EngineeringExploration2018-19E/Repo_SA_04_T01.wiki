@@ -10,9 +10,11 @@ Steps to be followed for creating Product Architecture
 3. Create a geometric layout.
 4. Identify the interactions between the subsystems.
 
-## Pub chart
+## Assign Weightage for the stated objectives
 
 ![00](https://user-images.githubusercontent.com/42449307/45939237-a5d32500-bfee-11e8-84d4-c7ded07b63e8.PNG)
+
+## PUGH Chart
 
 ![000](https://user-images.githubusercontent.com/42449307/45939283-fcd8fa00-bfee-11e8-91c5-c430b97504f6.PNG)
 
