@@ -18,6 +18,8 @@ Steps to be followed for creating Product Architecture
 
 ![000](https://user-images.githubusercontent.com/42449307/45939283-fcd8fa00-bfee-11e8-91c5-c430b97504f6.PNG)
 
+The best design selected is Concept 1
+
 ### Step 1. Creation of the functional structure
 
 ![99](https://user-images.githubusercontent.com/42449307/45939168-27768300-bfee-11e8-9831-0b5acc086d6b.PNG)
